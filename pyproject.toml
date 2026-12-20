@@ -1,0 +1,25 @@
+[project]
+name = "hedge-data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "LeeWayne", email = "islumberjacker@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp>=2.0",
+]
+
+[project.scripts]
+hedge-data = "hedge_data.server:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

@@ -1,0 +1,53 @@
+{
+  "_note": "Curated static map. Edit freely; as_of marks when a human last reviewed it. Revenue-by-region percentages are intentionally not hard-coded: refresh them from the latest 10-K (see get_filing_links).",
+  "NVDA": {
+    "name": "NVIDIA",
+    "cik": "0001045810",
+    "reporting_currency": "USD",
+    "as_of": "2026-12-11",
+    "upstream": [
+      {"ticker": "TSM", "name": "TSMC", "role": "foundry (wafers, CoWoS packaging)", "local_ticker": "2330.TW", "currency": "TWD"},
+      {"ticker": "000660.KS", "name": "SK hynix", "role": "HBM memory", "currency": "KRW"},
+      {"ticker": "005930.KS", "name": "Samsung Electronics", "role": "memory / foundry", "currency": "KRW"},
+      {"ticker": "MU", "name": "Micron", "role": "HBM memory", "currency": "USD"},
+      {"ticker": "ASML", "name": "ASML", "role": "EUV lithography (supplier to foundry)", "currency": "EUR"},
+      {"ticker": "AMKR", "name": "Amkor", "role": "OSAT packaging/test", "currency": "USD"},
+      {"ticker": "3711.TW", "name": "ASE Technology", "role": "OSAT packaging/test", "currency": "TWD"},
+      {"ticker": "2317.TW", "name": "Hon Hai (Foxconn)", "role": "server/board assembly", "currency": "TWD"},
+      {"ticker": "2382.TW", "name": "Quanta Computer", "role": "server ODM", "currency": "TWD"},
+      {"ticker": "3231.TW", "name": "Wistron", "role": "server/board ODM", "currency": "TWD"}
+    ],
+    "downstream": [
+      {"ticker": "MSFT", "name": "Microsoft", "role": "hyperscaler customer"},
+      {"ticker": "AMZN", "name": "Amazon", "role": "hyperscaler customer"},
+      {"ticker": "GOOGL", "name": "Alphabet", "role": "hyperscaler customer"},
+      {"ticker": "META", "name": "Meta", "role": "hyperscaler customer"},
+      {"ticker": "ORCL", "name": "Oracle", "role": "cloud customer"},
+      {"ticker": "DELL", "name": "Dell", "role": "server OEM"},
+      {"ticker": "SMCI", "name": "Super Micro", "role": "server OEM"}
+    ],
+    "competitors": [
+      {"ticker": "AMD", "name": "AMD"},
+      {"ticker": "AVGO", "name": "Broadcom"},
+      {"ticker": "INTC", "name": "Intel"}
+    ],
+    "fx_pairs": ["USDTWD", "USDKRW", "USDJPY", "USDCNY", "USDSGD", "EURUSD", "USDMXN", "USDINR"],
+    "fx_rationale": {
+      "USDTWD": "foundry/packaging/ODM costs and Taiwan revenue",
+      "USDKRW": "HBM memory supply",
+      "USDJPY": "materials, equipment, Japan demand",
+      "USDCNY": "China data-center demand / export-control exposure",
+      "USDSGD": "billing hub",
+      "EURUSD": "Europe demand, ASML equipment chain",
+      "USDMXN": "server assembly",
+      "USDINR": "emerging demand"
+    },
+    "commodities": ["CL=F", "NG=F", "HG=F", "GC=F", "SI=F", "PA=F", "ALI=F"],
+    "news_queries": [
+      "Nvidia export controls China",
+      "TSMC Taiwan geopolitical risk",
+      "semiconductor tariffs",
+      "HBM supply shortage"
+    ]
+  }
+}
