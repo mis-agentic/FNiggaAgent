@@ -16,3 +16,7 @@ Test: `uv run pytest -q`
 
 Known gaps: revenue-by-country (read from the 10-K linked by `get_company_financials`), options implied vol /
 forward points / CDS (need a paid feed), correlations align series by tail length not date.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

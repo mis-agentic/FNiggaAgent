@@ -1,8 +1,9 @@
 [project]
 name = "hedge-data"
 version = "0.1.0"
-description = "Add your description here"
+description = "MCP data server for semiconductor hedging research"
 readme = "README.md"
+license = "MIT"
 authors = [
     { name = "LeeWayne", email = "islumberjacker@gmail.com" }
 ]
